@@ -1,5 +1,7 @@
 # Site web du club Saveurs de génie utilisant le thème hugo [Eventre](https://github.com/themefisher/eventre/)
 
+[![Argo CD status](https://argocd.etsmtl.club/api/badge?name=saveursdegenie-shared&showAppName=true)](https://argocd.etsmtl.club/applications/saveursdegenie-shared)
+
 ## Dépendances
 
 * [Hugo](https://gohugo.io/)
