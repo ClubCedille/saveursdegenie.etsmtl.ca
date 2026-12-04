@@ -1,6 +1,6 @@
 # Site web du club Saveurs de génie utilisant le thème hugo [Eventre](https://github.com/themefisher/eventre/)
 
-[![Argo CD status](https://argocd.etsmtl.club/api/badge?name=saveursdegenie-shared&showAppName=true)](https://argocd.etsmtl.club/applications/saveursdegenie-shared) [![Gatus status](https://status.cedille.club/api/v1/endpoints/production_saveursdegenie-etsmtl-ca/health/badge.svg)](https://status.cedille.club/)
+[![Argo CD status](https://argocd.etsmtl.club/api/badge?name=saveursdegenie-shared&showAppName=true)](https://argocd.etsmtl.club/applications/saveursdegenie-shared) [![Gatus status](https://status.cedille.club/api/v1/endpoints/production_saveursdegenie-etsmtl-ca/health/badge.svg)](https://status.cedille.club/) [![Gatus status](https://status.cedille.club/api/v1/endpoints/production_saveursdegenie-etsmtl-ca/health/badge.svg)](https://status.cedille.club/) [![Uptime 30d](https://status.cedille.club/api/v1/endpoints/production_saveursdegenie-etsmtl-ca/uptimes/30d/badge.svg)](https://status.cedille.club/)
 
 ## Dépendances
 
